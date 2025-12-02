@@ -1,0 +1,2 @@
+# servidor
+Ajuda teu pai
